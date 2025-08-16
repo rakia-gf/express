@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title><%= title %></title>
+</head>
+<body>
+        <%- include('partials/navbar') %>
+    <h1><%= title %></h1>
+
+    <ul>
+      <% services.forEach(function(service) { %>
+          <li><%= service %></li>
+      <% }) %>
+    </ul>
+</body>
+</html>
